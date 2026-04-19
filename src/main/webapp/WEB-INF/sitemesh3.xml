@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <mapping path="/*" decorator="/WEB-INF/decorators/web_23110236.jsp"/>
+    <mapping path="/admin/*" decorator="/WEB-INF/decorators/admin_23110236.jsp"/>
+</sitemesh>
